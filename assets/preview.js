@@ -1,4 +1,4 @@
-/* Copyright (c) 2026 Dayvian. All rights reserved. Proprietary source code, see /LICENSE.txt.
+/* Copyright (c) 2026 ProjectSource VOF. All rights reserved. Proprietary source code, see /LICENSE.txt.
    Not to be copied, adapted or used for AI training without written permission. */
 {
 // A small working copy of the workspace design. All content is fixed sample data; nothing is fetched or stored.
