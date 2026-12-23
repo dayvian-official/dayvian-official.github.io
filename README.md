@@ -6,4 +6,6 @@ This repository is public. Product source, plans and configuration do not belong
 
 Preview locally with `python -m http.server 8080`, then open http://localhost:8080.
 
-The Outfit typeface in `assets/` is used under the SIL Open Font License, see `assets/outfit-LICENSE.txt`.
+`assets/ds/` holds the tokens and component styles, copied from the Dayvian design system. Do not edit them here. Page layout is in `assets/site.css`, and the workspace preview is in `assets/preview.js`.
+
+The Outfit typeface is used under the SIL Open Font License, see `assets/ds/fonts/Outfit-LICENSE.txt`.

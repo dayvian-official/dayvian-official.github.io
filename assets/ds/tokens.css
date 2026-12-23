@@ -1,0 +1,145 @@
+/* Dayvian design system — generated from tokens.json */
+@font-face { font-family: "Outfit"; src: url("fonts/Outfit.woff2") format("woff2"); font-weight: 100 900; font-display: swap; }
+:root, [data-theme="light"] {
+  --ground: #eef0f3;
+  --ground-hover: #e0e4ea;
+  --surface: #ffffff;
+  --surface-raised: #f6f7f9;
+  --surface-hover: #eaedf1;
+  --selected: #e4ebf9;
+  --text: #1b2230;
+  --text-muted: #566070;
+  --border: #dde1e7;
+  --border-strong: #7b8594;
+  --accent: #3a50cf;
+  --on-accent: #ffffff;
+  --danger: #b3261e;
+  --success: #056c62;
+  --warning: #8a5300;
+  --inverse: #1f2735;
+  --on-inverse: #ffffff;
+  --on-view: #101c30;
+  --view-mint: #53e4cc;
+  --view-mint-tint: #d5f3ee;
+  --view-mint-ink: #07665c;
+  --view-sky: #8fd0ff;
+  --view-sky-tint: #dcefff;
+  --view-sky-ink: #0b5688;
+  --view-indigo: #a5b2ff;
+  --view-indigo-tint: #e4e8fd;
+  --view-indigo-ink: #3546b8;
+  --view-lilac: #d9b8ff;
+  --view-lilac-tint: #f1e6fd;
+  --view-lilac-ink: #6a359f;
+  --view-peach: #ffc09a;
+  --view-peach-tint: #ffe9dc;
+  --view-peach-ink: #8c3f0e;
+  --view-sun: #ffd866;
+  --view-sun-tint: #fdf0c4;
+  --view-sun-ink: #6d4c00;
+  --shadow-float: 0 12px 40px rgba(20,27,40,0.18);
+}
+[data-theme="paper"] {
+  --ground: #efebe3;
+  --ground-hover: #e2dccf;
+  --surface: #fdfbf7;
+  --surface-raised: #f7f3ea;
+  --surface-hover: #ece6da;
+  --selected: #ece3cf;
+  --text: #29251e;
+  --text-muted: #625b4e;
+  --border: #e0d9ca;
+  --border-strong: #877d6a;
+  --accent: #3a50cf;
+  --on-accent: #ffffff;
+  --danger: #a8261c;
+  --success: #056c62;
+  --warning: #7d4b00;
+  --inverse: #2c2820;
+  --on-inverse: #fdfbf7;
+  --on-view: #101c30;
+  --view-mint: #53e4cc;
+  --view-mint-tint: #d5f3ee;
+  --view-mint-ink: #07665c;
+  --view-sky: #8fd0ff;
+  --view-sky-tint: #dcefff;
+  --view-sky-ink: #0b5688;
+  --view-indigo: #a5b2ff;
+  --view-indigo-tint: #e4e8fd;
+  --view-indigo-ink: #3546b8;
+  --view-lilac: #d9b8ff;
+  --view-lilac-tint: #f1e6fd;
+  --view-lilac-ink: #6a359f;
+  --view-peach: #ffc09a;
+  --view-peach-tint: #ffe9dc;
+  --view-peach-ink: #8c3f0e;
+  --view-sun: #ffd866;
+  --view-sun-tint: #fdf0c4;
+  --view-sun-ink: #6d4c00;
+  --shadow-float: 0 12px 40px rgba(41,37,30,0.2);
+}
+[data-theme="dark"] {
+  --ground: #0c1119;
+  --ground-hover: #1b2432;
+  --surface: #151c28;
+  --surface-raised: #1b2433;
+  --surface-hover: #263143;
+  --selected: #25355a;
+  --text: #eef2f8;
+  --text-muted: #a7b2c3;
+  --border: #2a3546;
+  --border-strong: #72819a;
+  --accent: #93a3ff;
+  --on-accent: #101828;
+  --danger: #ff9a92;
+  --success: #53e4cc;
+  --warning: #ffcf7d;
+  --inverse: #e6ebf4;
+  --on-inverse: #151c28;
+  --on-view: #101c30;
+  --view-mint: #53e4cc;
+  --view-mint-tint: #0f4447;
+  --view-mint-ink: #7fedd9;
+  --view-sky: #8fd0ff;
+  --view-sky-tint: #173f5c;
+  --view-sky-ink: #a9dbff;
+  --view-indigo: #a5b2ff;
+  --view-indigo-tint: #2a3965;
+  --view-indigo-ink: #c3cbff;
+  --view-lilac: #d9b8ff;
+  --view-lilac-tint: #3f3160;
+  --view-lilac-ink: #dfc6ff;
+  --view-peach: #ffc09a;
+  --view-peach-tint: #53372d;
+  --view-peach-ink: #ffcfb2;
+  --view-sun: #ffd866;
+  --view-sun-tint: #483d1f;
+  --view-sun-ink: #ffe08a;
+  --shadow-float: 0 12px 40px rgba(0,0,0,0.55);
+}
+:root {
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 1rem;
+  --space-4: 2rem;
+  --radius-sm: 0.25rem;
+  --radius: 0.5rem;
+  --radius-lg: 0.625rem;
+  --radius-full: 999px;
+  --control: 2rem;
+  --row-y: 0.625rem;
+  --rail-width: 3.75rem;
+  --sidebar-width: 15rem;
+  --list-width: 22rem;
+  --day-width: 18rem;
+  --font-ui: "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-brand: Outfit, system-ui, sans-serif;
+  --font-serif: Charter, "Bitstream Charter", Georgia, serif;
+}
+.display { font-family: var(--font-ui); font-size: 1.25rem; line-height: 1.3; font-weight: 600; letter-spacing: -0.01em; }
+.title { font-family: var(--font-ui); font-size: 1.125rem; line-height: 1.35; font-weight: 600; }
+.heading { font-family: var(--font-ui); font-size: 0.9375rem; line-height: 1.4; font-weight: 600; }
+.ui { font-family: var(--font-ui); font-size: 0.875rem; line-height: 1.45; font-weight: 400; }
+.small { font-family: var(--font-ui); font-size: 0.8125rem; line-height: 1.4; font-weight: 400; }
+.caption { font-family: var(--font-ui); font-size: 0.75rem; line-height: 1.35; font-weight: 500; }
+.reading { font-family: var(--font-ui); font-size: 0.9375rem; line-height: 1.6; font-weight: 400; }
