@@ -12,4 +12,4 @@ The Outfit typeface is used under the SIL Open Font License, see `assets/ds/font
 
 ## Licence
 
-Proprietary. Copyright 2026 ProjectSource VOF, all rights reserved. See `LICENSE.txt`.
+Proprietary. Copyright 2026 ProjectSource, all rights reserved. See `LICENSE.txt`.

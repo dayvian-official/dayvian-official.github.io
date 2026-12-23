@@ -1,11 +1,11 @@
-Copyright (c) 2026 ProjectSource VOF. All rights reserved.
+Copyright (c) 2026 ProjectSource. All rights reserved.
 
-Dayvian is a product of ProjectSource VOF.
+Dayvian is a product of ProjectSource, a vennootschap onder firma (general partnership).
 
 The source code, design, text, logos and other content of this website are
-proprietary to ProjectSource VOF. Public availability does not grant a licence.
+proprietary to ProjectSource. Public availability does not grant a licence.
 
-Without prior written permission from ProjectSource VOF, you may not copy, modify,
+Without prior written permission from ProjectSource, you may not copy, modify,
 distribute or reuse this material, or use it to train, fine-tune or evaluate
 AI models or to build datasets. Rights to text and data mining are reserved,
 including under Article 4(3) of Directive (EU) 2019/790.
@@ -13,6 +13,6 @@ including under Article 4(3) of Directive (EU) 2019/790.
 Rights that the law or the GitHub Terms of Service grant regardless of this
 notice are not affected.
 
-Exception: the Outfit typeface in assets/ds/fonts/ is not owned by ProjectSource VOF. It
+Exception: the Outfit typeface in assets/ds/fonts/ is not owned by ProjectSource. It
 is used under the SIL Open Font License 1.1, see
 assets/ds/fonts/Outfit-LICENSE.txt.
