@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 100 100" role="img" aria-label="Dayvian">
+<title>Dayvian</title>
+<style>@media (prefers-color-scheme:dark){.dv-fold{fill:#53E4CC}.dv-base{fill:#8697FF}.dv-type{fill:#F4F7FF}}</style>
+<path class="dv-fold" fill="#079B8D" d="M6 38.5V20C6 11.6 11.6 6 20 6H49C60.8 6 71.4 10.1 79.3 17.1L39.2 52.3C37.6 53.7 35.6 53.9 33.8 52.9Z"/>
+<path class="dv-base" fill="#4054D4" d="M6 51.6L33.3 66.8C36.1 68.4 39.3 68 41.8 65.8L86.9 25.8C91.5 32.7 94 41.1 94 50C94 74.7 74.3 94 49 94H20C11.6 94 6 88.4 6 80Z"/>
+</svg>
