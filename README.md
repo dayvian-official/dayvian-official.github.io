@@ -9,3 +9,7 @@ Preview locally with `python -m http.server 8080`, then open http://localhost:80
 `assets/ds/` holds the tokens and component styles, copied from the Dayvian design system. Do not edit them here. Page layout is in `assets/site.css`, and the workspace preview is in `assets/preview.js`.
 
 The Outfit typeface is used under the SIL Open Font License, see `assets/ds/fonts/Outfit-LICENSE.txt`.
+
+## Licence
+
+Proprietary. Copyright 2026 Dayvian, all rights reserved. See `LICENSE.txt`.
