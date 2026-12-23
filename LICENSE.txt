@@ -1,6 +1,7 @@
 Copyright (c) 2026 ProjectSource. All rights reserved.
 
-Dayvian is a product of ProjectSource, a vennootschap onder firma (general partnership).
+Dayvian is a product of ProjectSource, a vennootschap onder firma
+(general partnership) registered in the Netherlands, KvK number 86758268.
 
 The source code, design, text, logos and other content of this website are
 proprietary to ProjectSource. Public availability does not grant a licence.
